@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/avia-projekt/static/css/main.e6c13ad2.css",
+    "main.js": "/avia-projekt/static/js/main.566da51d.js",
+    "static/js/453.2f588e33.chunk.js": "/avia-projekt/static/js/453.2f588e33.chunk.js",
+    "index.html": "/avia-projekt/index.html",
+    "main.e6c13ad2.css.map": "/avia-projekt/static/css/main.e6c13ad2.css.map",
+    "main.566da51d.js.map": "/avia-projekt/static/js/main.566da51d.js.map",
+    "453.2f588e33.chunk.js.map": "/avia-projekt/static/js/453.2f588e33.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.566da51d.js"
+  ]
+}
